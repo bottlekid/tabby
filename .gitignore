@@ -1,0 +1,6 @@
+node_modules/
+dist/
+dist-extension/
+tabby-extension.zip
+.DS_Store
+*.local
