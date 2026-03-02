@@ -44,7 +44,7 @@ This project started in **Figma Make** as a fully interactive prototype, then wa
 
 No Chrome Web Store listing yet — install directly from the build:
 
-1. **Download** `tabby-extension.zip` from the [latest release](../../releases/latest) and unzip it
+1. **[Download tabby-extension.zip](https://github.com/bottlekid/tabby/releases/download/0.2.0/tabby-extension.zip)** and unzip it
 2. Open Chrome and go to `chrome://extensions`
 3. Toggle **Developer mode** on (top-right corner)
 4. Click **"Load unpacked"** and select the unzipped folder
@@ -58,8 +58,8 @@ No Chrome Web Store listing yet — install directly from the build:
 
 ```bash
 # Clone the repo
-git clone https://github.com/bottlekid/tabby-stack.git
-cd tabby-stack
+git clone https://github.com/bottlekid/tabby.git
+cd tabby
 
 # Install dependencies
 pnpm install
